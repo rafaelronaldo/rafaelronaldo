@@ -1,7 +1,3 @@
-# 👋 Rafael Ronaldo
-
-
-
 
 ## 🎓 Formação Acadêmica
 
