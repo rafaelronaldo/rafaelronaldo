@@ -1,13 +1,12 @@
 # 👋 Rafael Ronaldo
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** na **UDF – Centro Universitário do Distrito Federal**.
 
 ---
 
 ## 🎓 Formação Acadêmica
 
 **Análise e Desenvolvimento de Sistemas – UDF**  
-*Em andamento - Terceiro Semestre*
+*Concluído*
 
 ---
 
@@ -98,15 +97,6 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na **UDF – Centro 
 
 
 
-## 🎯 Objetivos Profissionais
-
-- Desenvolver projetos práticos para consolidar conhecimento  
-- Criar um portfólio sólido e organizado  
-- Evoluir para estágios e oportunidades na área de TI  
- 
-
----
-
 
 ## 📫 Contato
 
@@ -114,9 +104,6 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na **UDF – Centro 
 
 
 
----
 
-## 📚 Certificados
 
-- **Networkin Basics (Cisco):** *(https://www.credly.com/users/rafael-martins.0d09e199)*
-- **Technical Support Fundamentals (Google):** *(https://www.coursera.org/account/accomplishments/verify/JLQV5HF8WJH3)*  
+
